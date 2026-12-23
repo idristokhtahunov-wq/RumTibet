@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Авторские походы и путешествия по самым красивым горным маршрутам вместе с РумТибет.">
+  <title>РумТибет — путешествия, которые вдохновляют</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="РумТибет — на главную">
+        <img src="images/logo.svg" alt="РумТибет" width="146" height="48">
+      </a>
+      <nav class="main-nav" aria-label="Главная навигация">
+        <a href="#about">О нас</a>
+        <a href="#programs">Программы</a>
+        <a href="#tours">Туры</a>
+        <a href="#blog">Блог</a>
+        <a href="#gallery">Фотографии</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="button button-outline header-cta" href="#subscribe">Консультация</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <p class="eyebrow hero-eyebrow">Авторские путешествия с заботой о каждом</p>
+        <h1 id="hero-title">Насладись прогулкой<br>в горах с командой<br>единомышленников</h1>
+        <form class="tour-search" action="#" method="get">
+          <label class="search-field">
+            <span>Локация для тура</span>
+            <select name="location" required>
+              <option value="" selected disabled>Выберите направление</option>
+              <option value="altai">Алтай</option>
+              <option value="caucasus">Кавказ</option>
+              <option value="tibet">Тибет</option>
+              <option value="baikal">Байкал</option>
+            </select>
+          </label>
+          <label class="search-field">
+            <span>Дата похода</span>
+            <input type="date" name="date" aria-label="Дата похода">
+          </label>
+          <label class="search-field">
+            <span>Участники</span>
+            <select name="people" required>
+              <option value="" selected disabled>Количество человек</option>
+              <option value="1">1 человек</option>
+              <option value="2">2 человека</option>
+              <option value="3">3 человека</option>
+              <option value="4">4 человека</option>
+              <option value="5">5 и более</option>
+            </select>
+          </label>
+          <button class="button button-primary search-button" type="submit">Найти программу</button>
+        </form>
+      </div>
+      <a class="scroll-hint" href="#about" aria-label="Перейти к разделу о походе">
+        <span></span>
+      </a>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="container about-layout">
+        <div class="about-visual">
+          <img class="about-photo about-photo-back" src="images/about-mountain.jpg" alt="Горная долина, залитая утренним светом">
+          <img class="about-photo about-photo-front" src="images/about-lake.jpg" alt="Домик в солнечной горной долине">
+          <button class="play-button" type="button" aria-label="Воспроизвести видео о путешествии">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.7c0-.8.9-1.3 1.6-.9l9.1 6.1c.6.4.6 1.3 0 1.7l-9.1 6.1c-.7.4-1.6-.1-1.6-.9V5.7Z"/></svg>
+          </button>
+          <span class="photo-caption">Алтай, маршрут к мечте</span>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">О нашем походе</p>
+          <h2 id="about-title">Исследуйте все горные массивы мира вместе с нами</h2>
+          <p>Его корни уходят в один фрагмент классической латыни 45 года н.э., то есть более двух тысячелетий назад. Ричард МакКлинток, профессор латыни из колледжа Хэмпден-Сидней, штат Вирджиния, взял одно из самых странных слов в Lorem Ipsum.</p>
+          <p>Мы собираем небольшие группы, выбираем живописные маршруты и продумываем каждую деталь, чтобы вы могли наслаждаться дорогой и открывать для себя новые места.</p>
+          <a class="button button-primary" href="#programs">Программа тура</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section programs-section" id="programs" aria-labelledby="programs-title">
+      <div class="container programs-layout">
+        <div class="programs-copy">
+          <p class="eyebrow">Наше предложение</p>
+          <h2 id="programs-title">Лучшие программы для тебя</h2>
+          <p class="section-intro">Откройте для себя удивительные места, отдыхайте от городской суеты и наслаждайтесь путешествием в комфортном темпе.</p>
+          <ul class="benefit-list">
+            <li>
+              <span class="benefit-icon icon-guide" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><path d="M16 3 28 8v8c0 7.3-5.1 11.6-12 14-6.9-2.4-12-6.7-12-14V8l12-5Zm0 5-7 3v5c0 4.7 2.8 7.5 7 9.5 4.2-2 7-4.8 7-9.5v-5l-7-3Z"/><path d="m13.5 17 2 2 4-5"/></svg>
+              </span>
+              <span><strong>Опытный гид</strong><small>Профессиональный проводник знает маршрут и поможет почувствовать себя уверенно на каждом этапе.</small></span>
+            </li>
+            <li>
+              <span class="benefit-icon icon-safety" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><path d="M16 3 29 27H3L16 3Zm0 7-7.5 13h15L16 10Zm-1.2 4h2.4v5h-2.4v-5Zm0 6.5h2.4v2h-2.4v-2Z"/></svg>
+              </span>
+              <span><strong>Безопасный поход</strong><small>Заботимся о безопасности, выбираем проверенные тропы и учитываем подготовку участников.</small></span>
+            </li>
+            <li>
+              <span class="benefit-icon icon-price" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><path d="M16 3a5 5 0 0 1 5 5v1h4v19H7V9h4V8a5 5 0 0 1 5-5Zm-2 6h4V8a2 2 0 0 0-4 0v1Zm-2 5v2h8v-2h-8Zm0 5v2h8v-2h-8Z"/></svg>
+              </span>
+              <span><strong>Лояльные цены</strong><small>Честная стоимость без скрытых доплат — всё необходимое уже включено в программу.</small></span>
+            </li>
+          </ul>
+          <a class="button button-primary" href="#tours">Стоимость программ</a>
+        </div>
+        <div class="programs-mosaic" aria-label="Пейзажи наших маршрутов">
+          <img src="images/program-lake.jpg" alt="Турист наслаждается горячим напитком у озера">
+          <img src="images/program-hiker.jpg" alt="Турист на тропе среди скал">
+          <img src="images/program-summit.jpg" alt="Лыжник на снегу у горных вершин">
+          <img src="images/program-valley.jpg" alt="Горный пейзаж с долиной">
+        </div>
+      </div>
+    </section>
+
+    <section class="section destinations-section" id="tours" aria-labelledby="tours-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">По версии отдыхающих</p>
+          <h2 id="tours-title">Популярные направления</h2>
+        </div>
+        <div class="tour-grid">
+          <article class="tour-card">
+            <img class="tour-image" src="images/tour-1.jpg" alt="Горное озеро с лодками">
+            <span class="rating"><span aria-hidden="true">★</span> 4.9</span>
+            <div class="tour-card-content">
+              <div><h3>Озеро возле гор</h3><p>Романтическое приключение</p></div>
+              <span class="tour-price">от 480 $</span>
+            </div>
+            <p class="tour-description">Насладитесь свежим горным воздухом и невероятными видами в путешествии к самому сердцу Алтая.</p>
+            <a class="card-link" href="#subscribe" aria-label="Подробнее о туре «Озеро возле гор»">Подробнее <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="tour-card">
+            <img class="tour-image" src="images/tour-2.jpg" alt="Звёздное небо над горным хребтом">
+            <span class="rating"><span aria-hidden="true">★</span> 4.8</span>
+            <div class="tour-card-content">
+              <div><h3>Ночь в горах</h3><p>Впечатляющий альпийский поход</p></div>
+              <span class="tour-price">от 500 $</span>
+            </div>
+            <p class="tour-description">Маршрут для тех, кто хочет ненадолго замедлиться и увидеть горы в их первозданной красоте.</p>
+            <a class="card-link" href="#subscribe" aria-label="Подробнее о туре «Ночь в горах»">Подробнее <span aria-hidden="true">→</span></a>
+          </article>
+          <article class="tour-card">
+            <img class="tour-image" src="images/tour-3.jpg" alt="Путешественница встречает закат в горах">
+            <span class="rating"><span aria-hidden="true">★</span> 5.0</span>
+            <div class="tour-card-content">
+              <div><h3>Йога в горах</h3><p>Для тех, кто заботится о себе</p></div>
+              <span class="tour-price">от 230 $</span>
+            </div>
+            <p class="tour-description">Перезагрузитесь вдали от шума, восстановите силы и наполнитесь энергией природы.</p>
+            <a class="card-link" href="#subscribe" aria-label="Подробнее о туре «Йога в горах»">Подробнее <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+        <div class="section-action"><a class="button button-primary" href="#subscribe">Рейтинг направлений</a></div>
+      </div>
+    </section>
+
+    <section class="section blog-section" id="blog" aria-labelledby="blog-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Полезные статьи</p>
+          <h2 id="blog-title">Блог о путешествиях</h2>
+        </div>
+        <div class="blog-grid">
+          <article class="blog-card">
+            <a class="blog-image-link" href="#contacts" aria-label="Статья «Красивая Италия, какая она в реальности?»">
+              <img src="images/blog-1.jpg" alt="Цветные дома на скалистом берегу Италии">
+            </a>
+            <div class="blog-card-body">
+              <div class="blog-meta"><time datetime="2024-04-04">04/04/2024</time><span>Путешествия</span></div>
+              <h3><a href="#contacts">Красивая Италия, какая она в реальности?</a></h3>
+              <p>Для современного мира базовый вектор развития предполагает независимые способы реализации соответствующих условий активизации.</p>
+              <a class="card-link" href="#contacts">Читать статью <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card">
+            <a class="blog-image-link" href="#contacts" aria-label="Статья «Долой сомнения! Весь мир открыт для вас»">
+              <img src="images/blog-2.jpg" alt="Вид из самолёта на облака в лучах заката">
+            </a>
+            <div class="blog-card-body">
+              <div class="blog-meta"><time datetime="2024-03-15">15/03/2024</time><span>Советы гида</span></div>
+              <h3><a href="#contacts">Долой сомнения! Весь мир открыт для вас!</a></h3>
+              <p>Задача организации, в особенности же укрепление и развитие внутренней структуры поможет каждому выбрать свой маршрут.</p>
+              <a class="card-link" href="#contacts">Читать статью <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card">
+            <a class="blog-image-link" href="#contacts" aria-label="Статья «Как подготовиться к первому походу?»">
+              <img src="images/blog-3.jpg" alt="Путешественник на узкой улице старого города">
+            </a>
+            <div class="blog-card-body">
+              <div class="blog-meta"><time datetime="2024-02-20">20/02/2024</time><span>Подготовка</span></div>
+              <h3><a href="#contacts">Как подготовиться к путешествию в одиночку?</a></h3>
+              <p>Рассказываем, что взять с собой, как выбрать удобную экипировку и настроиться на большое приключение.</p>
+              <a class="card-link" href="#contacts">Читать статью <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="blog-card">
+            <a class="blog-image-link" href="#contacts" aria-label="Статья «Тихие места, в которые хочется возвращаться»">
+              <img src="images/blog-4.png" alt="Тадж-Махал и отражение в воде">
+            </a>
+            <div class="blog-card-body">
+              <div class="blog-meta"><time datetime="2024-01-12">12/01/2024</time><span>Маршруты</span></div>
+              <h3><a href="#contacts">Индия ... летим?</a></h3>
+              <p>Собрали несколько удивительных уголков природы, где можно по-настоящему почувствовать свободу.</p>
+              <a class="card-link" href="#contacts">Читать статью <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+        <div class="section-action"><a class="button button-primary" href="#contacts">Другие материалы</a></div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Фотоотчёт</p>
+          <h2 id="gallery-title">Делимся впечатлениями</h2>
+        </div>
+      </div>
+      <div class="gallery-grid" aria-label="Фотографии из путешествий">
+        <img class="gallery-wide" src="images/gallery-1.jpg" alt="Путешественники среди воздушных шаров в Каппадокии">
+        <img src="images/gallery-2.jpg" alt="Карта и фотоаппарат для путешествий">
+        <img src="images/gallery-3.jpg" alt="Парусная яхта у побережья">
+        <img src="images/gallery-4.png" alt="Лодки у бирюзового морского берега">
+        <img class="gallery-wide" src="images/gallery-5.jpg" alt="Путешественник в красном каньоне">
+        <img src="images/gallery-6.jpg" alt="Дневник и камера на карте маршрута">
+      </div>
+      <div class="section-action"><a class="button button-primary" href="#contacts">Наш Pinterest</a></div>
+    </section>
+
+    <section class="subscribe-section" id="subscribe" aria-labelledby="subscribe-title">
+      <div class="container subscribe-panel">
+        <div class="subscribe-copy">
+          <p class="eyebrow">Будь в курсе событий</p>
+          <h2 id="subscribe-title">Подпишись на нашу рассылку</h2>
+          <p>Подписывайтесь на полезную рассылку о путешествиях, скидках и новых маршрутах.</p>
+        </div>
+        <form class="subscribe-form" action="#" method="post">
+          <label for="name">Имя</label>
+          <input type="text" name="name" id="name" autocomplete="name" placeholder="Введите ваше имя">
+          <label for="email">Email</label>
+          <div class="subscribe-input-row">
+            <input type="email" name="email" id="email" autocomplete="email" placeholder="name@email.com" required>
+            <button class="button button-primary" type="submit">Подписаться</button>
+          </div>
+          <small>Нажимая на кнопку, вы соглашаетесь с условиями обработки персональных данных.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <a class="brand footer-brand" href="#home" aria-label="РумТибет — на главную">
+          <img src="images/logo.svg" alt="РумТибет" width="146" height="48">
+        </a>
+        <p>Путешествия по горам, которые вдохновляют и остаются в сердце надолго. Откройте свой путь вместе с нами.</p>
+        <a class="footer-contact" href="mailto:info@rumtibet.ru">info@rumtibet.ru</a>
+        <a class="footer-contact" href="tel:+74999221048">+7 (499) 922-10-48</a>
+        <div class="social-links" aria-label="Социальные сети">
+          <a href="#contacts" aria-label="Telegram">tg</a>
+          <a href="#contacts" aria-label="ВКонтакте">vk</a>
+          <a href="#contacts" aria-label="Pinterest">p</a>
+          <a href="#contacts" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <h2>Наши путешествия</h2>
+        <ul>
+          <li><a href="#tours">Походы по Алтаю</a></li>
+          <li><a href="#tours">Горные маршруты</a></li>
+          <li><a href="#tours">Путешествия выходного дня</a></li>
+          <li><a href="#tours">Экспедиции</a></li>
+          <li><a href="#tours">Йога-туры</a></li>
+          <li><a href="#tours">Семейные путешествия</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h2>О компании</h2>
+        <ul>
+          <li><a href="#about">О нас</a></li>
+          <li><a href="#programs">Наша команда</a></li>
+          <li><a href="#blog">Блог</a></li>
+          <li><a href="#gallery">Фотоотчёт</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+          <li><a href="#subscribe">Оставить заявку</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© РумТибет, 2024. Все права защищены.</span>
+        <a href="#contacts">Политика обработки персональных данных</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
