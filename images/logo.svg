@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 196 58" fill="none">
-  <path d="M5 46 28 8l13 22L54 11l22 35H5Z" fill="#F2C94C"/>
-  <path d="m18 46 10-17 10 17H18Zm19 0 13-22 14 22H37Z" fill="#fff"/>
-  <path d="m9 46 3-5h55l3 5H9Z" fill="#fff" opacity=".8"/>
-  <text x="85" y="29" fill="#fff" font-family="Arial,sans-serif" font-size="21" font-weight="700" letter-spacing=".5">РумТибет</text>
-  <text x="86" y="45" fill="#fff" font-family="Arial,sans-serif" font-size="8" font-weight="400" letter-spacing="1.45">ПУТЕШЕСТВУЙ С НАМИ</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 60" fill="none">
+  <path d="M1 20 47 4c4-1.4 8-.5 11 3l12 11c-8-1-12-5-18-7-5-2-9-1-14 1L14 17" fill="#fff"/>
+  <path d="M14 26 52 12l18 7L89 5c5-2 9-.5 12 4l12 13 9 4 17 3-22-1-16-3-13-7-9-7-7 4-10 5-12-3-12 3-13 3Z" fill="#fff"/>
+  <path d="M1 20 47 4m-33 22 38-14 18 7L89 5" stroke="#fff" stroke-width=".8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="70" y="55" fill="#fff" font-family="Arial,sans-serif" font-size="12" font-weight="400" letter-spacing="9" text-anchor="middle">РУМТИБЕТ</text>
 </svg>
